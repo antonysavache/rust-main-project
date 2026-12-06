@@ -1,5 +1,7 @@
 use uuid::Uuid;
 
+pub mod import;
+
 pub struct Job {
     pub id: Uuid,
     pub kind: String,
